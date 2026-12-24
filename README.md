@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/satya-ascii-portrait.svg" width="520" alt="ASCII symbol art portrait of Satya Narayan Sahu in glowing amber and cyan glyphs inside a deep navy aura frame">
+  <img src="assets/satya-ascii-portrait.svg" width="520" alt="Animated ASCII symbol art portrait of Satya Narayan Sahu — dancing amber and cyan glyphs tell a three-line story, then assemble into his portrait inside a deep navy aura frame (static portrait when motion is reduced)">
 </p>
 
 <p align="center">
