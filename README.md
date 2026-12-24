@@ -12,6 +12,14 @@
   <img src="assets/about-cinematic.svg" width="100%" alt="Cinematic pixel-art building notes by Satya Narayan Sahu: open it before you trust it, learn the layer below, break it smaller, read the error twice, finish small things often, write it down then attack it">
 </p>
 
+<p align="center">
+  <img src="assets/satya-ascii-portrait.svg" width="520" alt="ASCII symbol art portrait of Satya Narayan Sahu in glowing amber and cyan glyphs inside a deep navy aura frame">
+</p>
+
+<p align="center">
+  <img src="assets/satya-role-aura.svg" width="520" alt="Founding &amp; CEO (Tech) at SNSX">
+</p>
+
 <div align="center">
 
 ---
