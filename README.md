@@ -16,9 +16,11 @@
   <img src="assets/satya-ascii-portrait.svg" width="520" alt="Animated ASCII symbol art portrait of Satya Narayan Sahu — dancing amber and cyan glyphs tell a three-line story, then assemble into his portrait inside a deep navy aura frame (static portrait when motion is reduced)">
 </p>
 
-<p align="center">
-  <img src="assets/satya-role-aura.svg" width="520" alt="Founding &amp; CEO (Tech) at SNSX">
-</p>
+<div align="center">
+
+### Founding & CEO (Tech) at SNSX
+
+</div>
 
 <div align="center">
 
