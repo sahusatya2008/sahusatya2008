@@ -1,0 +1,294 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Animated story of the SNSX stack: sixty technologies from six disciplines flowing into one security-first core">
+  <title>60 technologies, 6 disciplines, one SNSX core.</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="76%">
+      <stop offset="0" stop-color="#0c1728"/>
+      <stop offset=".55" stop-color="#070e1a"/>
+      <stop offset="1" stop-color="#03060c"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#58d5ff" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#3fb950" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hexFill" cx="50%" cy="38%" r="68%">
+      <stop offset="0" stop-color="#14263e"/>
+      <stop offset=".6" stop-color="#0a1424"/>
+      <stop offset="1" stop-color="#060c16"/>
+    </radialGradient>
+    <linearGradient id="hexStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#74f7a4" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#58d5ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#bc8cff" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="numText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8ff0ff"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0 H0 V60" fill="none" stroke="#8fb4e0" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".6"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="470" fill="url(#bg)"/>
+  <rect width="1200" height="470" fill="url(#grid)"/>
+  <circle cx="394" cy="81" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.9s ease-in-out 0.33s infinite"/>
+    <circle cx="443" cy="40" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.64s ease-in-out 0.97s infinite"/>
+    <circle cx="504" cy="120" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.72s ease-in-out 1.91s infinite"/>
+    <circle cx="161" cy="113" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.02s ease-in-out 4.26s infinite"/>
+    <circle cx="479" cy="446" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.77s ease-in-out 2.5s infinite"/>
+    <circle cx="506" cy="253" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.69s ease-in-out 1.39s infinite"/>
+    <circle cx="227" cy="271" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.93s ease-in-out 1.68s infinite"/>
+    <circle cx="89" cy="40" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.89s ease-in-out 2.23s infinite"/>
+    <circle cx="924" cy="220" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.1s ease-in-out 1.63s infinite"/>
+    <circle cx="226" cy="359" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.87s ease-in-out 2.58s infinite"/>
+    <circle cx="1038" cy="336" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.6s ease-in-out 2.74s infinite"/>
+    <circle cx="614" cy="87" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.77s ease-in-out 0.68s infinite"/>
+    <circle cx="62" cy="309" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.85s ease-in-out 2.58s infinite"/>
+    <circle cx="382" cy="321" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.63s ease-in-out 2.24s infinite"/>
+    <circle cx="96" cy="55" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.26s ease-in-out 2.13s infinite"/>
+    <circle cx="87" cy="324" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.7s ease-in-out 4.47s infinite"/>
+    <circle cx="348" cy="185" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.69s ease-in-out 0.1s infinite"/>
+    <circle cx="212" cy="66" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.2s ease-in-out 0.98s infinite"/>
+    <circle cx="878" cy="190" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.66s ease-in-out 0.36s infinite"/>
+    <circle cx="658" cy="404" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.18s ease-in-out 3.89s infinite"/>
+    <circle cx="501" cy="173" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.82s ease-in-out 4.31s infinite"/>
+    <circle cx="222" cy="117" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.73s ease-in-out 0.05s infinite"/>
+    <circle cx="229" cy="139" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.43s ease-in-out 1.89s infinite"/>
+    <circle cx="677" cy="435" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.23s ease-in-out 4.28s infinite"/>
+    <circle cx="880" cy="216" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.52s ease-in-out 1.77s infinite"/>
+    <circle cx="137" cy="294" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 6.16s ease-in-out 0.86s infinite"/>
+    <circle cx="531" cy="63" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.4s ease-in-out 0.24s infinite"/>
+    <circle cx="193" cy="59" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 3.6s ease-in-out 2.76s infinite"/>
+    <circle cx="259" cy="180" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.09s ease-in-out 4.3s infinite"/>
+    <circle cx="570" cy="65" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.7s ease-in-out 4.47s infinite"/>
+    <circle cx="581" cy="52" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.47s ease-in-out 3.37s infinite"/>
+    <circle cx="575" cy="320" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 6.06s ease-in-out 0.1s infinite"/>
+    <circle cx="633" cy="79" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.52s ease-in-out 4.11s infinite"/>
+    <circle cx="364" cy="298" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.13s ease-in-out 3.13s infinite"/>
+    <circle cx="444" cy="88" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.58s ease-in-out 2.4s infinite"/>
+    <circle cx="401" cy="113" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.69s ease-in-out 3.63s infinite"/>
+    <circle cx="880" cy="114" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.45s ease-in-out 2.22s infinite"/>
+    <circle cx="1172" cy="363" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.34s ease-in-out 1.17s infinite"/>
+    <circle cx="1133" cy="212" r="1.1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.42s ease-in-out 4.3s infinite"/>
+    <circle cx="273" cy="114" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 4.75s ease-in-out 1.52s infinite"/>
+    <circle cx="1167" cy="284" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.23s ease-in-out 2.16s infinite"/>
+    <circle cx="950" cy="51" r="0.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.59s ease-in-out 4.09s infinite"/>
+    <circle cx="892" cy="225" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.18s ease-in-out 1.95s infinite"/>
+    <circle cx="117" cy="432" r="1.4" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.48s ease-in-out 2.08s infinite"/>
+    <circle cx="115" cy="84" r="1" fill="#a8c8f0" opacity=".2" style="animation: twinkle 5.05s ease-in-out 0.12s infinite"/>
+    <circle cx="560" cy="304" r="1.8" fill="#a8c8f0" opacity=".2" style="animation: twinkle 6.14s ease-in-out 3.72s infinite"/>
+  <rect width="1200" height="470" fill="url(#vig)"/>
+
+  <g font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif">
+    <text x="600" y="38" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="5.2" fill="#8fa6c0">THE SNSX STACK</text>
+    <path d="M300 34 H432 M768 34 H900" stroke="#2b3d55" stroke-width="1"/>
+    <circle cx="288" cy="34" r="2" fill="#3fb950"/>
+    <circle cx="912" cy="34" r="2" fill="#58d5ff"/>
+  </g>
+
+  <g>
+  <rect class="laneGlow l0" x="24" y="72" width="234" height="48" rx="12" fill="#3FB950" opacity="0"/>
+  <rect x="36" y="81" width="30" height="30" rx="8" fill="#3FB950" fill-opacity=".16" stroke="#3FB950" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="100.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#74F7A4">01</text>
+  <text x="78" y="97" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">Languages</text>
+  <text x="78" y="115" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">23 TECHNOLOGIES</text>
+</g><g>
+  <rect class="laneGlow l1" x="24" y="128" width="234" height="48" rx="12" fill="#58A6FF" opacity="0"/>
+  <rect x="36" y="137" width="30" height="30" rx="8" fill="#58A6FF" fill-opacity=".16" stroke="#58A6FF" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="156.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#63F0EF">02</text>
+  <text x="78" y="153" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">Systems &amp; Compilers</text>
+  <text x="78" y="171" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">7 TECHNOLOGIES</text>
+</g><g>
+  <rect class="laneGlow l2" x="24" y="184" width="234" height="48" rx="12" fill="#FF5C69" opacity="0"/>
+  <rect x="36" y="193" width="30" height="30" rx="8" fill="#FF5C69" fill-opacity=".16" stroke="#FF5C69" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="212.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FF9A8A">03</text>
+  <text x="78" y="209" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">Cybersecurity</text>
+  <text x="78" y="227" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">8 TECHNOLOGIES</text>
+</g><g>
+  <rect class="laneGlow l3" x="24" y="240" width="234" height="48" rx="12" fill="#BC8CFF" opacity="0"/>
+  <rect x="36" y="249" width="30" height="30" rx="8" fill="#BC8CFF" fill-opacity=".16" stroke="#BC8CFF" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="268.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#7C9BFF">04</text>
+  <text x="78" y="265" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">AI &amp; Vision</text>
+  <text x="78" y="283" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">8 TECHNOLOGIES</text>
+</g><g>
+  <rect class="laneGlow l4" x="24" y="296" width="234" height="48" rx="12" fill="#FF7AB8" opacity="0"/>
+  <rect x="36" y="305" width="30" height="30" rx="8" fill="#FF7AB8" fill-opacity=".16" stroke="#FF7AB8" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="324.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFB86C">05</text>
+  <text x="78" y="321" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">Web &amp; Data</text>
+  <text x="78" y="339" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">9 TECHNOLOGIES</text>
+</g><g>
+  <rect class="laneGlow l5" x="24" y="352" width="234" height="48" rx="12" fill="#F0B72F" opacity="0"/>
+  <rect x="36" y="361" width="30" height="30" rx="8" fill="#F0B72F" fill-opacity=".16" stroke="#F0B72F" stroke-opacity=".55" stroke-width="1.1"/>
+  <text x="51" y="380.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" fill="#74F7A4">06</text>
+  <text x="78" y="377" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">DevOps &amp; Geospatial</text>
+  <text x="78" y="395" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.3" fill="#7d93ad">5 TECHNOLOGIES</text>
+</g>
+
+  <g>
+  <path d="M262 96 C 386 96, 827.0 74.8, 853.0 119.8" fill="none" stroke="#3FB950" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f0" d="M262 96 C 386 96, 827.0 74.8, 853.0 119.8" fill="none" stroke="#3FB950" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g><g>
+  <path d="M262 152 C 386 152, 774.5 122.1, 816.5 152.6" fill="none" stroke="#58A6FF" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f1" d="M262 152 C 386 152, 774.5 122.1, 816.5 152.6" fill="none" stroke="#58A6FF" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g><g>
+  <path d="M262 208 C 386 208, 745.7 186.7, 796.6 197.5" fill="none" stroke="#FF5C69" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f2" d="M262 208 C 386 208, 745.7 186.7, 796.6 197.5" fill="none" stroke="#FF5C69" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g><g>
+  <path d="M262 264 C 386 264, 745.7 257.3, 796.6 246.5" fill="none" stroke="#BC8CFF" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f3" d="M262 264 C 386 264, 745.7 257.3, 796.6 246.5" fill="none" stroke="#BC8CFF" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g><g>
+  <path d="M262 320 C 386 320, 774.5 321.9, 816.5 291.4" fill="none" stroke="#FF7AB8" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f4" d="M262 320 C 386 320, 774.5 321.9, 816.5 291.4" fill="none" stroke="#FF7AB8" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g><g>
+  <path d="M262 376 C 386 376, 827.0 369.2, 853.0 324.2" fill="none" stroke="#F0B72F" stroke-opacity=".16" stroke-width="1.4"/>
+  <path class="flow f5" d="M262 376 C 386 376, 827.0 369.2, 853.0 324.2" fill="none" stroke="#F0B72F" stroke-opacity=".9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="2 21"/>
+</g>
+
+  <!-- core -->
+  <circle cx="912" cy="222" r="196" fill="url(#coreGlow)" class="corePulse"/>
+  <circle cx="912" cy="222" r="166" fill="none" stroke="#8fb4e0" stroke-opacity=".1" stroke-width="1"/>
+  <circle cx="912" cy="222" r="148" fill="none" stroke="#9fc4ff" stroke-opacity=".32" stroke-width="1.4" stroke-dasharray="2.5 8" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 912 222" to="360 912 222" dur="24s" repeatCount="indefinite"/>
+  </circle>
+  <path class="arcPulse a0" d="M1037.31 235.17 A126 126 0 0 1 986.06 323.94" fill="none" stroke="#3FB950" stroke-width="5.5" stroke-linecap="round" opacity=".4"/><path class="arcPulse a1" d="M963.25 337.11 A126 126 0 0 1 860.75 337.11" fill="none" stroke="#58A6FF" stroke-width="5.5" stroke-linecap="round" opacity=".4"/><path class="arcPulse a2" d="M837.94 323.94 A126 126 0 0 1 786.69 235.17" fill="none" stroke="#FF5C69" stroke-width="5.5" stroke-linecap="round" opacity=".4"/><path class="arcPulse a3" d="M786.69 208.83 A126 126 0 0 1 837.94 120.06" fill="none" stroke="#BC8CFF" stroke-width="5.5" stroke-linecap="round" opacity=".4"/><path class="arcPulse a4" d="M860.75 106.89 A126 126 0 0 1 963.25 106.89" fill="none" stroke="#FF7AB8" stroke-width="5.5" stroke-linecap="round" opacity=".4"/><path class="arcPulse a5" d="M986.06 120.06 A126 126 0 0 1 1037.31 208.83" fill="none" stroke="#F0B72F" stroke-width="5.5" stroke-linecap="round" opacity=".4"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 912 222" to="-360 912 222" dur="30s" repeatCount="indefinite"/>
+    <circle cx="1060" cy="222" r="4.4" fill="#74f7a4"/>
+    <circle cx="1060" cy="222" r="1.8" fill="#fff"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="120 912 222" to="480 912 222" dur="40s" repeatCount="indefinite"/>
+    <circle cx="1078" cy="222" r="2.8" fill="#58d5ff"/>
+  </g>
+
+  <polygon points="1000.0,222.0 956.0,298.2 868.0,298.2 824.0,222.0 868.0,145.8 956.0,145.8" fill="url(#hexFill)" stroke="url(#hexStroke)" stroke-width="2"/>
+  <polygon points="986.0,222.0 949.0,286.1 875.0,286.1 838.0,222.0 875.0,157.9 949.0,157.9" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="1"/>
+  <text x="912" y="188" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="5" fill="#8fa6c0">SNSX</text>
+  <text x="912" y="240" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="58" font-weight="800" fill="url(#numText)">60</text>
+  <text x="912" y="262" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="3" fill="#7d93ad">TECHNOLOGIES</text>
+
+  <circle class="capDot c0" cx="392.0" cy="436" r="4" fill="#3FB950" opacity="0"/><text class="cap c0" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">Languages are how I write a thought down.</text>
+    <circle class="capDot c1" cx="386.5" cy="436" r="4" fill="#58A6FF" opacity="0"/><text class="cap c1" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">Systems are where the abstractions run out.</text>
+    <circle class="capDot c2" cx="454.5" cy="436" r="4" fill="#FF5C69" opacity="0"/><text class="cap c2" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">Security is proof before trust.</text>
+    <circle class="capDot c3" cx="440.5" cy="436" r="4" fill="#BC8CFF" opacity="0"/><text class="cap c3" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">AI is a student that can also act.</text>
+    <circle class="capDot c4" cx="390.5" cy="436" r="4" fill="#FF7AB8" opacity="0"/><text class="cap c4" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">The web is the part everyone gets to touch.</text>
+    <circle class="capDot c5" cx="380.0" cy="436" r="4" fill="#F0B72F" opacity="0"/><text class="cap c5" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="20" fill="#b9c8dc" opacity="0">Geospatial is home, Moon and Mars included.</text>
+  <text class="finale" x="600" y="443" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="21" font-weight="700" fill="#eef5ff" opacity="0">Sixty tools. Six disciplines. One security-first mindset.</text>
+
+  <style>
+  .flow { animation: flow 2.8s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -23; } }
+  .f1 { animation-delay: -.45s; } .f2 { animation-delay: -.9s; } .f3 { animation-delay: -1.35s; }
+  .f4 { animation-delay: -1.8s; } .f5 { animation-delay: -2.25s; }
+
+  .corePulse { animation: corePulse 5.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes corePulse { 0%, 100% { opacity: .78; } 50% { opacity: 1; } }
+
+  .arcPulse { animation: arcPulse 5.4s ease-in-out infinite; }
+  .a1 { animation-delay: .9s; } .a2 { animation-delay: 1.8s; } .a3 { animation-delay: 2.7s; }
+  .a4 { animation-delay: 3.6s; } .a5 { animation-delay: 4.5s; }
+  @keyframes arcPulse { 0%, 100% { opacity: .28; } 50% { opacity: 1; } }
+
+  @keyframes twinkle { 0%, 100% { opacity: .14; } 50% { opacity: .7; } }
+
+    @keyframes lane0 {
+    0%, 2.08% { opacity: 0; }
+    2.98% { opacity: .12; }
+    13.68% { opacity: .12; }
+    14.58%, 100% { opacity: 0; }
+  }
+    .laneGlow.l0 { animation: lane0 24.0s linear infinite; }
+  @keyframes cap0 {
+    0%, 2.08% { opacity: 0; }
+    2.98% { opacity: 1; }
+    13.27% { opacity: 1; }
+    14.17%, 100% { opacity: 0; }
+  }
+    .cap.c0, .capDot.c0 { animation: cap0 24.0s linear infinite; }
+  @keyframes lane1 {
+    0%, 14.58% { opacity: 0; }
+    15.48% { opacity: .12; }
+    26.18% { opacity: .12; }
+    27.08%, 100% { opacity: 0; }
+  }
+    .laneGlow.l1 { animation: lane1 24.0s linear infinite; }
+  @keyframes cap1 {
+    0%, 14.58% { opacity: 0; }
+    15.48% { opacity: 1; }
+    25.77% { opacity: 1; }
+    26.67%, 100% { opacity: 0; }
+  }
+    .cap.c1, .capDot.c1 { animation: cap1 24.0s linear infinite; }
+  @keyframes lane2 {
+    0%, 27.08% { opacity: 0; }
+    27.98% { opacity: .12; }
+    38.68% { opacity: .12; }
+    39.58%, 100% { opacity: 0; }
+  }
+    .laneGlow.l2 { animation: lane2 24.0s linear infinite; }
+  @keyframes cap2 {
+    0%, 27.08% { opacity: 0; }
+    27.98% { opacity: 1; }
+    38.27% { opacity: 1; }
+    39.17%, 100% { opacity: 0; }
+  }
+    .cap.c2, .capDot.c2 { animation: cap2 24.0s linear infinite; }
+  @keyframes lane3 {
+    0%, 39.58% { opacity: 0; }
+    40.48% { opacity: .12; }
+    51.18% { opacity: .12; }
+    52.08%, 100% { opacity: 0; }
+  }
+    .laneGlow.l3 { animation: lane3 24.0s linear infinite; }
+  @keyframes cap3 {
+    0%, 39.58% { opacity: 0; }
+    40.48% { opacity: 1; }
+    50.77% { opacity: 1; }
+    51.67%, 100% { opacity: 0; }
+  }
+    .cap.c3, .capDot.c3 { animation: cap3 24.0s linear infinite; }
+  @keyframes lane4 {
+    0%, 52.08% { opacity: 0; }
+    52.98% { opacity: .12; }
+    63.68% { opacity: .12; }
+    64.58%, 100% { opacity: 0; }
+  }
+    .laneGlow.l4 { animation: lane4 24.0s linear infinite; }
+  @keyframes cap4 {
+    0%, 52.08% { opacity: 0; }
+    52.98% { opacity: 1; }
+    63.27% { opacity: 1; }
+    64.17%, 100% { opacity: 0; }
+  }
+    .cap.c4, .capDot.c4 { animation: cap4 24.0s linear infinite; }
+  @keyframes lane5 {
+    0%, 64.58% { opacity: 0; }
+    65.48% { opacity: .12; }
+    76.18% { opacity: .12; }
+    77.08%, 100% { opacity: 0; }
+  }
+    .laneGlow.l5 { animation: lane5 24.0s linear infinite; }
+  @keyframes cap5 {
+    0%, 64.58% { opacity: 0; }
+    65.48% { opacity: 1; }
+    75.77% { opacity: 1; }
+    76.67%, 100% { opacity: 0; }
+  }
+    .cap.c5, .capDot.c5 { animation: cap5 24.0s linear infinite; }
+  @keyframes finale { 0%, 77.08% { opacity: 0; transform: translateY(4px); } 78.68% { opacity: 1; transform: none; } 97% { opacity: 1; } 100% { opacity: 0; } }
+  .finale { animation: finale 24.0s ease-in-out infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flow, .corePulse, .arcPulse, .finale, .laneGlow, .cap { animation: none !important; }
+    .cap, .capDot, .finale { opacity: 1 !important; }
+    .cap, .capDot { display: none; }
+    .finale { display: inline; }
+    circle[style] { animation: none !important; opacity: .4 !important; }
+  }
+  </style>
+</svg>

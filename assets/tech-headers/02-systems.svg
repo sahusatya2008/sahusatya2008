@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="172" viewBox="0 0 600 172" role="img" aria-label="Systems, OS &amp; Compiler Tooling — 24–30, 7 technologies">
+  <title>Systems, OS &amp; Compiler Tooling — 24–30, 7 technologies</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08182e"/>
+      <stop offset="1" stop-color="#08101d"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".42"/>
+      <stop offset=".55" stop-color="#58A6FF" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#63F0EF" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#060d18" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".72" stop-color="#eef5ff"/>
+      <stop offset="1" stop-color="#63F0EF"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cfe3ff" fill-opacity=".09"/>
+    </pattern>
+    <clipPath id="cardClip"><rect x="0" y="0" width="600" height="172" rx="22"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="600" height="172" fill="url(#bg)"/>
+    <rect width="600" height="172" fill="url(#dots)"/>
+    <circle cx="512" cy="86" r="120" fill="url(#aura)" class="aura"/>
+    <path d="M0 150 H600" stroke="#58A6FF" stroke-opacity=".12" stroke-width="1"/>
+    <rect class="sheen" x="-120" y="-30" width="74" height="232" fill="url(#sheen)" opacity="0"/>
+  </g>
+  <rect x="0.75" y="0.75" width="598.5" height="170.5" rx="21.25" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+
+  <!-- left: index pill, title, tagline -->
+  <g>
+    <rect x="28" y="21" width="61" height="26" rx="13" fill="#58A6FF"/>
+    <text x="58.5" y="38.4" text-anchor="middle" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing=".4" fill="#05101c">24–30</text>
+    <text x="102" y="38" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.7" fill="#9fb3cc">7 TECHNOLOGIES</text>
+
+    <text x="28" y="91" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="-.2" fill="url(#title)">Systems, OS &amp;</text>
+    <text x="28" y="130" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="36" font-weight="800" letter-spacing="-.2" fill="url(#title)">Compiler Tooling</text>
+
+    <circle cx="34" cy="146.5" r="4" fill="#63F0EF" class="tagDot"/>
+    <text x="46" y="151.5" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="14.5" font-weight="500" letter-spacing=".3" fill="#9fb2cc">compilers · kernels · tooling</text>
+  </g>
+
+  <!-- right: orbiting emblem -->
+  <g transform="translate(512 86)">
+    <circle r="64" fill="none" stroke="#63F0EF" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="2.5 7.5" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="55" fill="none" stroke="#58A6FF" stroke-opacity=".35" stroke-width="1.3" stroke-dasharray="18 9" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-46" y="-46" width="92" height="92" rx="23" fill="url(#tile)" stroke="#58A6FF" stroke-opacity=".55" stroke-width="1.4"/>
+    <rect x="-42" y="-42" width="84" height="84" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="1"/>
+    <g transform="translate(-44.4 -44.4) scale(1.85)" color="#f2f7ff">
+      <g stroke="#f2f7ff" stroke-width="2" stroke-linecap="round" stroke-opacity=".85">
+        <path d="M17 8 V13 M24 6.5 V13 M31 8 V13 M17 35 V40 M24 35 V41.5 M31 35 V40 M8 17 H13 M6.5 24 H13 M8 31 H13 M35 17 H40 M35 24 H41.5 M35 31 H40"/>
+      </g>
+      <rect x="13" y="13" width="22" height="22" rx="5" fill="#071018" fill-opacity=".6" stroke="#f2f7ff" stroke-width="2.2"/>
+      <rect x="19" y="19" width="10" height="10" rx="2.4" fill="#58A6FF" class="pulseFill"/>
+      <rect x="22.2" y="22.2" width="3.6" height="3.6" rx="1" fill="#071018"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+      <circle cx="64" cy="0" r="6.5" fill="#63F0EF" opacity=".28"/>
+      <circle cx="64" cy="0" r="3.4" fill="#63F0EF"/>
+      <circle cx="64" cy="0" r="1.4" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <style>
+    .sheen { animation: cardSheen 9s ease-in-out 2.5s infinite; }
+    @keyframes cardSheen {
+      0%, 68% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+      72% { opacity: .3; }
+      88% { opacity: .22; }
+      100% { transform: translateX(780px) skewX(-18deg); opacity: 0; }
+    }
+    .aura { animation: auraPulse 4.6s ease-in-out infinite; }
+    @keyframes auraPulse { 0%, 100% { opacity: .82; } 50% { opacity: 1; } }
+    .tagDot { animation: tagDot 2.8s ease-in-out infinite; }
+    @keyframes tagDot { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    .cursor { animation: blink 1.15s steps(1) infinite; }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    .pulseFill { animation: fillPulse 2.8s ease-in-out infinite; }
+    @keyframes fillPulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    .pulseStroke { animation: strokePulse 2.8s ease-in-out infinite; }
+    @keyframes strokePulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    .pulseNode { animation: nodePulse 3s ease-in-out infinite; }
+    .pulseNode.n1 { animation-delay: .9s; }
+    @keyframes nodePulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .sheen { animation: none; opacity: 0; }
+      .aura, .tagDot, .cursor, .pulseFill, .pulseStroke, .pulseNode { animation: none; opacity: 1; }
+    }
+  </style>
+</svg>

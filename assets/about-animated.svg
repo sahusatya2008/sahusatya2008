@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="878" viewBox="0 0 1200 878" role="img" aria-label="About Satya Narayan Sahu: security researcher and systems builder">
+  <title>About Satya Narayan Sahu</title>
+  <desc>I'm Satya Narayan Sahu: security researcher, systems builder, and a stubborn opener of things I don't understand. I hold a CEH, though the habit came first. I keep returning to cryptography and operating systems because both are honest. The proof holds or it doesn't. The kernel survives or it panics and hands you the exact line where you were wrong. There's no bluffing your way through either one. That curiosity spilled into AI, programming languages, SNSX, and web development. Different tools, same itch. Something looks like magic, so I take it apart until it isn't magic anymore, then rebuild it cleaner and a lot safer than I found it. These days I'm writing kernels and my own programming language, with security designed into the toolchain instead of taped on at the end. I'm also building AI that can teach and act, and mapping Moon and Mars analog sites from Earth with satellite data. My favorite moment in any problem is when it finally gets small enough to hold. Break it into pieces, understand every piece, then write the simplest version that actually works. If I had to put the goal in one line: learn deeply, write clean code, and grow into a security engineer who creates things that last.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="34%" r="80%">
+      <stop offset="0" stop-color="#0d1929"/>
+      <stop offset=".55" stop-color="#080f1b"/>
+      <stop offset="1" stop-color="#04070d"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3fb950" stop-opacity=".2"/>
+      <stop offset=".55" stop-color="#58d5ff" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#58d5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.00" stop-color="#3FB950"/><stop offset="0.20" stop-color="#58A6FF"/><stop offset="0.40" stop-color="#FF5C69"/><stop offset="0.60" stop-color="#BC8CFF"/><stop offset="0.80" stop-color="#FF7AB8"/><stop offset="1.00" stop-color="#F0B72F"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset=".7" stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".55"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="878" fill="url(#bg)"/>
+  <g opacity=".5">
+    <line x1="40" y1="40" x2="1160" y2="40" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="78" x2="1160" y2="78" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="116" x2="1160" y2="116" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="154" x2="1160" y2="154" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="192" x2="1160" y2="192" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="230" x2="1160" y2="230" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="268" x2="1160" y2="268" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="306" x2="1160" y2="306" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="344" x2="1160" y2="344" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="382" x2="1160" y2="382" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="420" x2="1160" y2="420" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="458" x2="1160" y2="458" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="496" x2="1160" y2="496" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="534" x2="1160" y2="534" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="572" x2="1160" y2="572" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="610" x2="1160" y2="610" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="648" x2="1160" y2="648" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="686" x2="1160" y2="686" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="724" x2="1160" y2="724" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="762" x2="1160" y2="762" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="800" x2="1160" y2="800" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="838" x2="1160" y2="838" stroke="#8fb4e0" stroke-opacity=".035"/><line x1="40" y1="876" x2="1160" y2="876" stroke="#8fb4e0" stroke-opacity=".035"/>
+  </g>
+  <circle cx="880" cy="150" r="330" fill="url(#warm)" class="aura"/>
+  <rect width="1200" height="878" fill="url(#vig)"/>
+  <rect x=".5" y=".5" width="1199" height="877" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
+  <circle class="dust u0" cx="180" cy="90" r="1.6" fill="#9fc4ff"/><circle class="dust u1" cx="980" cy="120" r="1.2" fill="#9fc4ff"/><circle class="dust u2" cx="1080" cy="360" r="1.8" fill="#9fc4ff"/><circle class="dust u3" cx="140" cy="420" r="1.3" fill="#9fc4ff"/><circle class="dust u4" cx="760" cy="70" r="1.1" fill="#9fc4ff"/><circle class="dust u5" cx="1130" cy="620" r="1.5" fill="#9fc4ff"/><circle class="dust u6" cx="320" cy="700" r="1.2" fill="#9fc4ff"/><circle class="dust u7" cx="860" cy="520" r="1.4" fill="#9fc4ff"/>
+
+  <text x="64" y="66" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="4.6" fill="#8fa6c0">SATYA NARAYAN SAHU</text>
+  <text x="1136" y="66" text-anchor="end" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#5b7285">SECURITY RESEARCHER · SNSX</text>
+  <path d="M64 86 H1136" stroke="url(#rule)" stroke-width="1"/>
+
+  <line class="spine" x1="48" y1="120" x2="48" y2="730" stroke="url(#spine)" stroke-width="2" stroke-linecap="round" pathLength="1" stroke-dasharray="1" opacity=".8"/>
+  <circle class="dot d0" cx="48" cy="120" r="4" fill="#3FB950"/><circle class="dot d1" cx="48" cy="214" r="4" fill="#58A6FF"/><circle class="dot d2" cx="48" cy="343" r="4" fill="#FF5C69"/><circle class="dot d3" cx="48" cy="472" r="4" fill="#BC8CFF"/><circle class="dot d4" cx="48" cy="601" r="4" fill="#FF7AB8"/><circle class="dot d5" cx="48" cy="695" r="4" fill="#F0B72F"/>
+
+  <rect class="hl h0" x="309.0" y="202" width="141.0" height="25" rx="3" fill="#ffd77a"/><rect class="hl h1" x="889.0" y="202" width="75.0" height="25" rx="3" fill="#ffd77a"/><rect class="hl h2" x="150.0" y="495" width="98.0" height="25" rx="3" fill="#ffd77a"/><rect class="hl h3" x="207.0" y="530" width="169.0" height="25" rx="3" fill="#ffd77a"/><rect class="hl h4" x="714.0" y="589" width="222.0" height="25" rx="3" fill="#ffd77a"/><rect class="hl h5" x="258.0" y="718" width="243.0" height="25" rx="3" fill="#ffd77a"/>
+  <text class="ln k0" x="112" y="128" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">I'm Satya Narayan Sahu: security researcher, systems builder, and a stubborn opener of</text><text class="ln k1" x="112" y="163" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">things I don't understand. I hold a CEH, though the habit came first.</text><text class="ln k2" x="112" y="222" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">I keep returning to cryptography and operating systems because both are honest. The proof</text><text class="ln k3" x="112" y="257" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">holds or it doesn't. The kernel survives or it panics and hands you the exact line where you</text><text class="ln k4" x="112" y="292" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">were wrong. There's no bluffing your way through either one.</text><text class="ln k5" x="112" y="351" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">That curiosity spilled into AI, programming languages, SNSX, and web development. Different</text><text class="ln k6" x="112" y="386" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">tools, same itch. Something looks like magic, so I take it apart until it isn't magic anymore, then</text><text class="ln k7" x="112" y="421" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">rebuild it cleaner and a lot safer than I found it.</text><text class="ln k8" x="112" y="480" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">These days I'm writing kernels and my own programming language, with security designed into</text><text class="ln k9" x="112" y="515" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">the toolchain instead of taped on at the end. I'm also building AI that can teach and act, and</text><text class="ln k10" x="112" y="550" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">mapping Moon and Mars analog sites from Earth with satellite data.</text><text class="ln k11" x="112" y="609" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">My favorite moment in any problem is when it finally gets small enough to hold. Break it into</text><text class="ln k12" x="112" y="644" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">pieces, understand every piece, then write the simplest version that actually works.</text><text class="ln k13" x="112" y="703" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">If I had to put the goal in one line: learn deeply, write clean code, and grow into a security</text><text class="ln k14" x="112" y="738" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="24" fill="#dbe6f3">engineer who creates things that last.</text>
+
+  <g class="cursor">
+    <rect class="blink" x="510.0" y="719" width="2.6" height="23" rx="1.2" fill="#74f7a4"/>
+  </g>
+
+  <g class="sign">
+    <text x="1136" y="816" text-anchor="end" font-family="'Bradley Hand', 'Segoe Script', 'Chalkboard SE', 'Comic Sans MS', cursive" font-size="34" font-weight="700" fill="#e6edf3" opacity=".92">Satya</text>
+    <path class="signLine" pathLength="1" d="M950 826 C 990 833, 1080 830, 1128 819" fill="none" stroke="#74f7a4" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="1"/>
+  </g>
+  <text x="64" y="816" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#5b7285">SNSX · EARTH</text>
+
+  <style>
+  .spine { animation: spine 26s linear infinite both; }
+  @keyframes spine {
+    0%, 4% { stroke-dashoffset: 1; }
+    20.77% { stroke-dashoffset: 0; }
+    93% { stroke-dashoffset: 0; opacity: .8; }
+    96%, 100% { stroke-dashoffset: 0; opacity: 0; }
+  }
+
+  .aura { transform-box: fill-box; transform-origin: center; animation: aura 7s ease-in-out infinite; }
+  @keyframes aura { 0%, 100% { opacity: .75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.04); } }
+
+  .dust { animation: drift 11s ease-in-out infinite; }
+  @keyframes drift { 0%, 100% { transform: translate(0, 0); opacity: .12; } 50% { transform: translate(7px, -11px); opacity: .42; } }
+  .u1 { animation-duration: 13s; animation-delay: 2s; }
+  .u2 { animation-duration: 9s; animation-delay: 4s; }
+  .u3 { animation-duration: 12s; animation-delay: 1s; }
+  .u4 { animation-duration: 10s; animation-delay: 3s; }
+  .u5 { animation-duration: 14s; animation-delay: 2s; }
+  .u6 { animation-duration: 11s; animation-delay: 5s; }
+  .u7 { animation-duration: 12s; animation-delay: 1s; }
+
+  .cursor { animation: cursorFade 26s linear infinite both; }
+  @keyframes cursorFade {
+    0%, 58% { opacity: 0; } 60% { opacity: 1; }
+    93% { opacity: 1; } 96%, 100% { opacity: 0; }
+  }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+
+  .sign { animation: signIn 26s ease infinite both; }
+  @keyframes signIn {
+    0%, 61% { opacity: 0; transform: translateY(6px); }
+    65% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .signLine { animation: signDraw 26s ease-in-out infinite both; }
+  @keyframes signDraw {
+    0%, 63% { stroke-dashoffset: 1; }
+    72% { stroke-dashoffset: 0; }
+    93% { stroke-dashoffset: 0; opacity: 1; }
+    96%, 100% { stroke-dashoffset: 0; opacity: 0; }
+  }
+
+    @keyframes dot0 {
+    0%, 6.15% { opacity: 0; transform: scale(0); }
+    7.55% { opacity: 1; transform: scale(1.25); }
+    8.35% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d0 { animation: dot0 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln0 {
+    0%, 6.15% { opacity: 0; transform: translateY(9px); }
+    8.27% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k0 { animation: ln0 26.0s linear infinite both; }
+  @keyframes ln1 {
+    0%, 8.27% { opacity: 0; transform: translateY(9px); }
+    10.38% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k1 { animation: ln1 26.0s linear infinite both; }
+  @keyframes dot1 {
+    0%, 10.38% { opacity: 0; transform: scale(0); }
+    11.78% { opacity: 1; transform: scale(1.25); }
+    12.58% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d1 { animation: dot1 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln2 {
+    0%, 10.38% { opacity: 0; transform: translateY(9px); }
+    12.50% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k2 { animation: ln2 26.0s linear infinite both; }
+  @keyframes hl0 {
+    0%, 14.81% { opacity: 0; transform: scaleX(0); }
+    15.21% { opacity: .17; }
+    17.12% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h0 { animation: hl0 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+  @keyframes hl1 {
+    0%, 14.81% { opacity: 0; transform: scaleX(0); }
+    15.21% { opacity: .17; }
+    17.12% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h1 { animation: hl1 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+  @keyframes ln3 {
+    0%, 12.50% { opacity: 0; transform: translateY(9px); }
+    14.62% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k3 { animation: ln3 26.0s linear infinite both; }
+  @keyframes ln4 {
+    0%, 14.62% { opacity: 0; transform: translateY(9px); }
+    16.73% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k4 { animation: ln4 26.0s linear infinite both; }
+  @keyframes dot2 {
+    0%, 16.73% { opacity: 0; transform: scale(0); }
+    18.13% { opacity: 1; transform: scale(1.25); }
+    18.93% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d2 { animation: dot2 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln5 {
+    0%, 16.73% { opacity: 0; transform: translateY(9px); }
+    18.85% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k5 { animation: ln5 26.0s linear infinite both; }
+  @keyframes ln6 {
+    0%, 18.85% { opacity: 0; transform: translateY(9px); }
+    20.96% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k6 { animation: ln6 26.0s linear infinite both; }
+  @keyframes ln7 {
+    0%, 20.96% { opacity: 0; transform: translateY(9px); }
+    23.08% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k7 { animation: ln7 26.0s linear infinite both; }
+  @keyframes dot3 {
+    0%, 23.08% { opacity: 0; transform: scale(0); }
+    24.48% { opacity: 1; transform: scale(1.25); }
+    25.28% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d3 { animation: dot3 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln8 {
+    0%, 23.08% { opacity: 0; transform: translateY(9px); }
+    25.19% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k8 { animation: ln8 26.0s linear infinite both; }
+  @keyframes ln9 {
+    0%, 25.19% { opacity: 0; transform: translateY(9px); }
+    27.31% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k9 { animation: ln9 26.0s linear infinite both; }
+  @keyframes hl2 {
+    0%, 29.62% { opacity: 0; transform: scaleX(0); }
+    30.02% { opacity: .17; }
+    31.92% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h2 { animation: hl2 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+  @keyframes ln10 {
+    0%, 27.31% { opacity: 0; transform: translateY(9px); }
+    29.42% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k10 { animation: ln10 26.0s linear infinite both; }
+  @keyframes hl3 {
+    0%, 31.73% { opacity: 0; transform: scaleX(0); }
+    32.13% { opacity: .17; }
+    34.04% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h3 { animation: hl3 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+  @keyframes dot4 {
+    0%, 29.42% { opacity: 0; transform: scale(0); }
+    30.82% { opacity: 1; transform: scale(1.25); }
+    31.62% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d4 { animation: dot4 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln11 {
+    0%, 29.42% { opacity: 0; transform: translateY(9px); }
+    31.54% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k11 { animation: ln11 26.0s linear infinite both; }
+  @keyframes hl4 {
+    0%, 33.85% { opacity: 0; transform: scaleX(0); }
+    34.25% { opacity: .17; }
+    36.15% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h4 { animation: hl4 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+  @keyframes ln12 {
+    0%, 31.54% { opacity: 0; transform: translateY(9px); }
+    33.65% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k12 { animation: ln12 26.0s linear infinite both; }
+  @keyframes dot5 {
+    0%, 33.65% { opacity: 0; transform: scale(0); }
+    35.05% { opacity: 1; transform: scale(1.25); }
+    35.85% { opacity: 1; transform: scale(1); }
+    93% { opacity: 1; transform: scale(1); }
+    96%, 100% { opacity: 0; transform: scale(1); }
+  }
+  .dot.d5 { animation: dot5 26.0s linear infinite both; transform-box: fill-box; transform-origin: center; }
+  @keyframes ln13 {
+    0%, 33.65% { opacity: 0; transform: translateY(9px); }
+    35.77% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k13 { animation: ln13 26.0s linear infinite both; }
+  @keyframes ln14 {
+    0%, 35.77% { opacity: 0; transform: translateY(9px); }
+    37.88% { opacity: 1; transform: translateY(0); }
+    93% { opacity: 1; }
+    96%, 100% { opacity: 0; }
+  }
+  .ln.k14 { animation: ln14 26.0s linear infinite both; }
+  @keyframes hl5 {
+    0%, 40.19% { opacity: 0; transform: scaleX(0); }
+    40.59% { opacity: .17; }
+    42.50% { opacity: .17; transform: scaleX(1); }
+    93% { opacity: .17; transform: scaleX(1); }
+    96%, 100% { opacity: 0; transform: scaleX(1); }
+  }
+  .hl.h5 { animation: hl5 26.0s linear infinite both; transform-box: fill-box; transform-origin: left center; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .ln, .dot, .spine, .sign, .signLine, .cursor, .dust, .aura { animation: none !important; opacity: 1 !important; }
+    .hl { animation: none !important; opacity: .17 !important; transform: none !important; }
+    .blink { animation: none !important; opacity: 1 !important; }
+  }
+  </style>
+</svg>

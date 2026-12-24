@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="42" viewBox="0 0 114 42" role="img" aria-label="FastAPI">
+  <title>FastAPI</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101b2e"/><stop offset="1" stop-color="#080e19"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#29a79b"/><stop offset="1" stop-color="#016e66"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="0.5" y="0.5" width="113" height="41" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="114" height="42" fill="url(#bg)"/>
+    <rect x="0" y="0" width="3" height="42" fill="#009688"/>
+    <rect x="0.5" y="0.5" width="113" height="41" rx="10" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+    <rect x="8" y="7" width="28" height="28" rx="8" fill="url(#tile)"/>
+    <rect x="8" y="7" width="28" height="28" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".26"/>
+    <g transform="translate(13 12) scale(0.75)"><path fill="#ffffff" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/></g>
+    <text x="43" y="27.2" font-family="Arial, 'Helvetica Neue', Helvetica, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" letter-spacing=".2" fill="#f2f7ff">FastAPI</text>
+    <g transform="skewX(-24)"><rect class="sheen" x="-70" y="-12" width="42" height="66" fill="url(#sheen)" opacity="0"/></g>
+  </g>
+  <style>
+    .sheen { animation: shine 9s linear infinite; animation-delay: -4.74s; }
+    @keyframes shine { 0%, 72% { transform: translateX(0); opacity: 0; } 76% { opacity: .45; } 90% { opacity: .45; } 100% { transform: translateX(264px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .sheen { animation: none; opacity: 0; } }
+  </style>
+</svg>
